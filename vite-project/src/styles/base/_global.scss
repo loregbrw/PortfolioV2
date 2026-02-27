@@ -1,0 +1,23 @@
+﻿@use "../abstracts/variables" as *;
+
+@import url('https://fonts.cdnfonts.com/css/euclid-circular-a');
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+
+* {
+    font-family: $font-body;
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: $foreground;
+    background-color: $background;
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 4rem;
+    font-family: $font-display;
+}
