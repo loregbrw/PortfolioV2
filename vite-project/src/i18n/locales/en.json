@@ -1,3 +1,17 @@
 ﻿{
-    
+    "about": {
+        "title": "About"
+    },
+    "experience": {
+        "title": "Experience"
+    },
+    "skills": {
+        "title": "Skills"
+    },
+    "projects": {
+        "title": "Projects"
+    },
+    "contact": {
+        "title": "Contact"
+    }
 }

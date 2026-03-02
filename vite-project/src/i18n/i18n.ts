@@ -1,21 +1,23 @@
-﻿import i18n from 'i18next'
-import { initReactI18next } from 'react-i18next'
+﻿import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
 
-import pt from './locales/pt.json'
-import en from './locales/en.json'
+import pt from "./locales/pt.json";
+import en from "./locales/en.json";
+
+const savedLanguage = localStorage.getItem("language") || "pt";
 
 i18n
     .use(initReactI18next)
     .init({
         resources: {
             pt: { translation: pt },
-            en: { translation: en }
+            en: { translation: en },
         },
-        lng: 'pt',
-        fallbackLng: 'en',
+        lng: savedLanguage,
+        fallbackLng: "en",
         interpolation: {
-            escapeValue: false
-        }
-    })
+            escapeValue: false,
+        },
+    });
 
-export default i18n
+export default i18n;
