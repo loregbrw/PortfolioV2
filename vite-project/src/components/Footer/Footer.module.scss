@@ -1,0 +1,33 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.footer {
+    border-top: 1px solid rgba($foreground, 0.07);
+    padding-block: 2rem;
+}
+
+.inner {
+    @include container;
+    @include flex(row, space-between, center);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.copy {
+    font-size: 0.85rem;
+    color: $muted-foreground;
+}
+
+.links {
+    @include flex(row, flex-end, center, 1.5rem);
+
+    a {
+        font-size: 0.85rem;
+        color: $muted-foreground;
+        transition: color $transition-base;
+
+        &:hover {
+            color: $foreground;
+        }
+    }
+}
