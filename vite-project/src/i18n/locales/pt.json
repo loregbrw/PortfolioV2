@@ -1,17 +1,55 @@
-﻿{
+{
+    "home": {
+        "greeting": "Olá, eu sou",
+        "name": "Lorena Gobara Falci",
+        "role": "Desenvolvedora Full Stack",
+        "tagline": "Gosto de desenvolver aplicações web e APIs REST, resolver problemas com código limpo e explorar novas ferramentas e tecnologias.",
+        "cta_contact": "Entre em contato",
+        "cta_projects": "Ver projetos"
+    },
     "about": {
-        "title": "Sobre"
+        "title": "Sobre",
+        "bio": "Sou desenvolvedora Full-Stack com foco em .NET e sistemas de manufatura, atuando na criação de soluções que conectam software e processos industriais. Trabalho com APIs, integrações e aplicações web, sempre priorizando organização, clareza arquitetural e código limpo. Busco evoluir constantemente como desenvolvedora e contribuir com soluções que tenham impacto real no negócio."
     },
     "experience": {
-        "title": "Experiência"
+        "title": "Experiência",
+        "items": {
+            "exp-1": {
+                "role": "Junior Digital Solutions Technician",
+                "company": "Bosch Brasil",
+                "period": "Ago 2025 – Presente",
+                "description": "Desenvolvimento e manutenção de soluções de Sistema de Execução de Manufatura (MES) para linhas de produção automatizadas e manuais."
+            },
+            "exp-2": {
+                "role": "Digital Solutions Trainee",
+                "company": "Bosch Brasil",
+                "period": "Dez 2024 – Jul 2025",
+                "description": "Codesenvolvimento de um sistema de gestão de competências e desempenho com dashboards interativos, contribuindo desde o conceito até a implantação."
+            },
+            "exp-3": {
+                "role": "Digital Solutions Apprentice",
+                "company": "Bosch Brasil",
+                "period": "Ago 2023 – Nov 2024",
+                "description": "Conclusão de dupla certificação técnica em Desenvolvimento de Sistemas (SENAI e Bosch) com participação em projetos práticos de software."
+            }
+        }
     },
     "skills": {
         "title": "Habilidades"
     },
     "projects": {
-        "title": "Projetos"
+        "title": "Projetos",
+        "view_code": "Ver repositório",
+        "view_live": "Acessar",
+        "items": {
+            "portfolio": {
+                "title": "Portfólio V2",
+                "description": "Meu portfólio pessoal feito com React, TypeScript e Sass."
+            }
+        }
     },
     "contact": {
-        "title": "Contato"
+        "title": "Contato",
+        "subtitle": "Sempre aberta a novos desafios, projetos e colaborações. Vamos conversar."
     }
 }

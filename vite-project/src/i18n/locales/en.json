@@ -1,17 +1,63 @@
-﻿{
+{
     "about": {
-        "title": "About"
+        "title": "About",
+        "bio": "I'm a Full-Stack Developer focused on .NET and manufacturing systems (MES), creating solutions that connect backend, frontend, and industrial processes. I work with APIs, dashboards, and system integrations, always aiming to turn complex challenges into efficient and functional solutions."
     },
     "experience": {
-        "title": "Experience"
+        "title": "Experience",
+        "items": {
+            "exp-1": {
+                "role": "Junior Digital Solutions Technician",
+                "company": "Bosch Brasil",
+                "period": "Aug 2025 – Present",
+                "description": "Developing and maintaining Manufacturing Execution System (MES) solutions for automated and manual production lines."
+            },
+            "exp-2": {
+                "role": "Digital Solutions Trainee",
+                "company": "Bosch Brasil",
+                "period": "Dec 2024 – Jul 2025",
+                "description": "Co-developer of a competency and performance management system with interactive dashboards, contributing from concept to deployment."
+            },
+            "exp-3": {
+                "role": "Digital Solutions Apprentice",
+                "company": "Bosch Brasil",
+                "period": "Aug 2023 – Nov 2024",
+                "description": "Completed dual technical certifications in Systems Development (SENAI and Bosch) while participating in practical software projects."
+            }
+        }
     },
     "skills": {
         "title": "Skills"
     },
     "projects": {
-        "title": "Projects"
+        "title": "Projects",
+        "view_code": "View code",
+        "view_live": "View live",
+        "items": {
+            "portfolio": {
+                "title": "Portfolio V2",
+                "description": "My personal portfolio built with React, TypeScript, and Sass."
+            },
+            "bosch-dashboard": {
+                "title": "Performance Dashboard",
+                "description": "Competency and performance management system with interactive dashboards, built during my trainee period at Bosch."
+            },
+            "bosch-mes": {
+                "title": "MES Solution",
+                "description": "Manufacturing Execution System for automated and manual production lines at Bosch."
+            }
+        }
     },
     "contact": {
-        "title": "Contact"
+        "title": "Contact",
+        "subtitle": "Let's talk! Reach out through the links below."
+    },
+    "home": {
+        "greeting": "Hi, I'm",
+        "name": "Lorena Gobara Falci",
+        "role": "Full Stack Developer",
+        "tagline": "I enjoy developing web applications and REST APIs, solving problems with clean code, and exploring new tools and technologies.",
+        "cta_contact": "Get in touch",
+        "cta_projects": "See projects"
     }
 }
