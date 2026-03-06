@@ -1,0 +1,43 @@
+@use 'sass:color';
+@use 'abstracts/variables' as *;
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.75rem;
+    border-radius: $border-radius;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all $transition-base;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.primary {
+    background-color: $primary;
+    color: $primary-foreground;
+
+    &:hover {
+        background-color: color.adjust($primary, $lightness: -8%);
+    }
+}
+
+.secondary {
+    border: 1px solid rgba($foreground, 0.2);
+    color: $foreground;
+
+    &:hover {
+        border-color: rgba($foreground, 0.5);
+        background-color: rgba($foreground, 0.05);
+    }
+}
+
+.ghost {
+    border: 1px solid rgba($foreground, 0.15);
+    color: $muted-foreground;
+
+    &:hover {
+        color: $foreground;
+        border-color: rgba($foreground, 0.4);
+        background-color: rgba($foreground, 0.05);
+    }
+}
