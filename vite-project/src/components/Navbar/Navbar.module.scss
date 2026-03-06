@@ -1,0 +1,119 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color: rgba($background, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba($foreground, 0.07);
+}
+
+.nav {
+    @include container;
+    @include flex(row, space-between, center);
+    height: 4rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: $foreground;
+
+    transition: color $transition-base;
+
+    &:hover {
+        color: $primary;
+    }
+}
+
+.links {
+    @include flex(row, center, center, 2rem);
+
+    a {
+        color: $muted-foreground;
+        transition: color $transition-base;
+
+        &:hover {
+            color: $foreground;
+        }
+    }
+}
+
+.actions {
+    @include flex(row, flex-end, center, 0.75rem);
+}
+
+.langBtn {
+    background: transparent;
+    border: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+
+    cursor: pointer;
+
+    img {
+        width: 24px;
+        height: 24px;
+        border-radius: $border-radius-full;
+    }
+}
+
+.menuBtn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+
+    span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background-color: $foreground;
+        transition: transform $transition-base, opacity $transition-base;
+    }
+
+    &.menuOpen span {
+        &:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        &:nth-child(2) {
+            opacity: 0;
+        }
+
+        &:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    .menuBtn {
+        display: flex;
+    }
+
+    .links {
+        display: none;
+        position: fixed;
+        top: 4rem;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: $background;
+        padding: 1.5rem;
+        gap: 1rem;
+        border-bottom: 1px solid rgba($foreground, 0.07);
+
+        &.linksOpen {
+            display: flex;
+        }
+    }
+}
