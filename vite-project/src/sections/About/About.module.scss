@@ -1,0 +1,16 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.about {
+    @include section;
+    @include container;
+    @include fade-in-up;
+}
+
+.inner {
+    @include flex(column, flex-start, flex-start, 1.5rem);
+}
+
+.title {
+    @include section-title;
+}
