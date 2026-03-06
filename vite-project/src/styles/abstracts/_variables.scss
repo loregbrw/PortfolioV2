@@ -1,6 +1,7 @@
-﻿$foreground: #e8eaf0;
+$foreground: #e8eaf0;
 $muted-foreground: #a3b1c5;
 $background: #0a0e1a;
+$background-secondary: #0f1628;
 
 $primary: #3b82f6;
 $primary-foreground: #ffffff;
@@ -9,4 +10,12 @@ $accent: #ef4444;
 $accent-foreground: #ffffff;
 
 $font-body: 'Euclid Circular A', sans-serif;
-$font-display: "Caprasimo", serif;
+$font-display: 'Caprasimo', serif;
+
+$border-radius: 8px;
+$border-radius-full: 999px;
+$container-max-width: 1100px;
+
+$transition-fast: 0.2s ease;
+$transition-base: 0.25s ease;
+$transition-slow: 0.4s ease;
