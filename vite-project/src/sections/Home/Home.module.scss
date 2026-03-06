@@ -1,0 +1,96 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.home {
+    @include flex(row, space-between, center, 3rem);
+    min-height: 100svh;
+    padding-top: 4rem;
+    @include container;
+
+    @media (max-width: 767px) {
+        flex-direction: column-reverse;
+        justify-content: center;
+        gap: 2.5rem;
+        padding-block: 10rem 3rem;
+    }
+}
+
+.content {
+    @include flex(column, flex-start, flex-start, 1.25rem);
+    flex: 1;
+}
+
+.greeting {
+    color: $primary;
+    font-size: 1.1rem;
+    animation: fadeInUp 0.6s ease 0.1s both;
+}
+
+.name {
+    line-height: 1.1;
+    color: $foreground;
+    animation: fadeInUp 0.6s ease 0.25s both;
+}
+
+.subtitle {
+    color: $accent;
+    font-weight: 500;
+    animation: fadeInUp 0.6s ease 0.3s both;
+}
+
+.tagline {
+    animation: fadeInUp 0.6s ease 0.35s both;
+
+    max-width: 650px;
+}
+
+.actions {
+    @include flex(row, flex-start, center, 1rem);
+    flex-wrap: wrap;
+    animation: fadeInUp 0.6s ease 0.45s both;
+}
+
+.photoWrapper {
+    width: 300px;
+    height: 300px;
+    border-radius: $border-radius-full;
+    background: linear-gradient(135deg, $primary, $accent);
+    padding: 3px;
+    box-shadow: 0 0 0 8px $background, 0 0 0 10px $foreground;
+    animation: fadeIn 0.9s ease 0.4s both;
+
+    @media (max-width: 767px) {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+.photo {
+    width: 100%;
+    height: 100%;
+    border-radius: $border-radius-full;
+    object-fit: cover;
+    display: block;
+}
