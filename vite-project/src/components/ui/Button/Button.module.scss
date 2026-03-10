@@ -3,9 +3,9 @@
 
 .btn {
     display: inline-block;
-    padding: 0.75rem 1.75rem;
+    padding: .75rem 1.75rem;
     border-radius: $border-radius;
-    font-size: 0.9rem;
+    font-size: .9rem;
     font-weight: 500;
     transition: all $transition-base;
     cursor: pointer;
@@ -22,22 +22,22 @@
 }
 
 .secondary {
-    border: 1px solid rgba($foreground, 0.2);
+    border: 1px solid rgba($foreground, .2);
     color: $foreground;
 
     &:hover {
-        border-color: rgba($foreground, 0.5);
-        background-color: rgba($foreground, 0.05);
+        border-color: rgba($foreground, .5);
+        background-color: rgba($foreground, .05);
     }
 }
 
 .ghost {
-    border: 1px solid rgba($foreground, 0.15);
+    border: 1px solid rgba($foreground, .15);
     color: $muted-foreground;
 
     &:hover {
         color: $foreground;
-        border-color: rgba($foreground, 0.4);
-        background-color: rgba($foreground, 0.05);
+        border-color: rgba($foreground, .4);
+        background-color: rgba($foreground, .05);
     }
 }

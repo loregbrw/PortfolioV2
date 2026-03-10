@@ -45,23 +45,23 @@
 .greeting {
     color: $primary;
     font-size: 1.1rem;
-    animation: fadeInUp 0.6s ease 0.1s both;
+    animation: fadeInUp .6s ease .1s both;
 }
 
 .name {
     line-height: 1.1;
     color: $foreground;
-    animation: fadeInUp 0.6s ease 0.25s both;
+    animation: fadeInUp .6s ease .25s both;
 }
 
 .subtitle {
     color: $accent;
     font-weight: 500;
-    animation: fadeInUp 0.6s ease 0.3s both;
+    animation: fadeInUp .6s ease .3s both;
 }
 
 .tagline {
-    animation: fadeInUp 0.6s ease 0.35s both;
+    animation: fadeInUp .6s ease .35s both;
 
     max-width: 650px;
 }
@@ -69,7 +69,7 @@
 .actions {
     @include flex(row, flex-start, center, 1rem);
     flex-wrap: wrap;
-    animation: fadeInUp 0.6s ease 0.45s both;
+    animation: fadeInUp .6s ease .45s both;
 }
 
 .photoWrapper {
@@ -79,7 +79,7 @@
     background: linear-gradient(135deg, $primary, $accent);
     padding: 3px;
     box-shadow: 0 0 0 8px $background, 0 0 0 10px $foreground;
-    animation: fadeIn 0.9s ease 0.4s both;
+    animation: fadeIn .9s ease .4s both;
 
     @media (max-width: 767px) {
         width: 200px;
