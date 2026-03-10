@@ -1,0 +1,21 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.contact {
+    @include section;
+    @include container;
+    @include fade-in-up;
+}
+
+.inner {
+    @include flex(column, flex-start, flex-start, 1.5rem);
+}
+
+.title {
+    @include section-title;
+}
+
+.links {
+    @include flex(row, flex-start, center, 1rem);
+    flex-wrap: wrap;
+}

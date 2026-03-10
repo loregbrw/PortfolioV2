@@ -1,0 +1,30 @@
+@use 'abstracts/variables' as *;
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        140deg,
+        $background 0%,
+        $background 45%,
+        $background-secondary 50%,
+        $background 55%,
+        $background 100%
+    );
+
+    background-size: 300% 300%;
+    animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}

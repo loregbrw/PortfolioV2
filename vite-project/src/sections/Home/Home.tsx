@@ -14,8 +14,8 @@ const Home = () => {
                 <h3 className={styles.subtitle}>{t('home.role')}</h3>
                 <span className={styles.tagline}>{t('home.tagline')}</span>
                 <div className={styles.actions}>
-                    <Button href="#contact">{t('home.cta_contact')}</Button>
-                    <Button href="#projects" variant="secondary">{t('home.cta_projects')}</Button>
+                    <Button href="#contact">{t('home.contact')}</Button>
+                    <Button href="#projects" variant="secondary">{t('home.projects')}</Button>
                 </div>
             </div>
 

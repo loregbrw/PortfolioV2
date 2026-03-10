@@ -1,33 +1,30 @@
-import { useState } from 'react'
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+import BackgroundOrbs from '@/components/ui/BackgroundAnimation';
+import Home from '@/sections/Home';
+import About from '@/sections/About';
+import Experience from '@/sections/Experience';
+import Skills from '@/sections/Skills';
+import Education from '@/sections/Education';
+import Projects from '@/sections/Projects';
+import Contact from '@/sections/Contact';
 
-import Navbar from './components/Navbar'
+const App = () => (
+    <>
+        <BackgroundOrbs />
+        <Navbar />
+        <main>
+            <Home />
+            <About />
+            <Experience />
+            <Skills />
+            <Education />
+            <Projects />
+            <Contact />
+        </main>
+        <Footer />
+    </>
+);
 
-const App = () => {
-    const [count, setCount] = useState(0)
+export default App;
 
-    return (
-        <>
-            <Navbar />
-            <div>
-                <a href="https://vite.dev" target="_blank">
-                </a>
-                <a href="https://react.dev" target="_blank">
-                </a>
-            </div>
-            <h1>Lorena Gobara Falci</h1>
-            <div className="card">
-                <button onClick={() => setCount((count) => count + 1)}>
-                    count is {count}
-                </button>
-                <p>
-                    Edit <code>src/App.tsx</code> and save to test HMR
-                </p>
-            </div>
-            <p className="read-the-docs">
-                Click on the Vite and React logos to learn more
-            </p>
-        </>
-    )
-}
-
-export default App
