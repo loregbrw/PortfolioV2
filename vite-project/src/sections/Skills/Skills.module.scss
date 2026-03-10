@@ -1,0 +1,47 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.skills {
+    @include section;
+    @include container;
+    @include fade-in-up;
+}
+
+.inner {
+    @include flex(column, flex-start, flex-start, 2.5rem);
+}
+
+.title {
+    @include section-title;
+}
+
+.groups {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    width: 100%;
+
+    @include respond-to('md') {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.interests {
+    @include flex(column, flex-start, flex-start, 1rem);
+    width: 100%;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba($foreground, .07);
+}
+
+.interestsLabel {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: $accent;
+}
+
+.interestPills {
+    @include flex(row, flex-start, center, .6rem);
+    flex-wrap: wrap;
+}

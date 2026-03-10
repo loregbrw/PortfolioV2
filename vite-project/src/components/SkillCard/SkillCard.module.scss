@@ -1,0 +1,16 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.card {
+    @include flex(column, flex-start, flex-start, 1rem);
+    background: $background-secondary;
+    border-radius: $border-radius;
+    border: 1px solid rgba($primary, .25);
+    padding: 1.5rem;
+    transition: border-color $transition-base, transform $transition-slow;
+
+    &:hover {
+        border-color: $primary;
+        transform: translateY(-4px);
+    }
+}
