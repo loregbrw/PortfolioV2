@@ -1,13 +1,16 @@
-export interface Project {
+export interface Base {
     id: string
+}
+
+export interface Project extends Base {
     tags: string[]
     access?: string
     repo?: string
     image: string
 }
 
-export interface Experience {
-    id: string
+export interface SkillGroup extends Base {
+    skills: string[]
 }
 
 export interface NavLink {
@@ -16,6 +19,6 @@ export interface NavLink {
 }
 
 export interface SocialLink {
-    label: string
+    id: string
     url: string
 }
