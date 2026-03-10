@@ -1,7 +1,9 @@
 import { useTranslation } from 'react-i18next';
 
 import { EXPERIENCES } from '@/data';
-import { Timeline, TimelineItem } from '@/components/Timeline';
+import Timeline from '@/components/Timeline';
+import TimelineItem from '@/components/TimelineItem';
+
 import useInView from '@/hooks/useInView';
 
 import styles from './Experience.module.scss';

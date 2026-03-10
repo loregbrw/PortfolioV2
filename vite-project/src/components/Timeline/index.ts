@@ -1,1 +1,1 @@
-export { Timeline, TimelineItem } from './Timeline';
+export { default } from './Timeline';

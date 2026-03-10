@@ -1,0 +1,57 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+
+.item {
+    position: relative;
+    padding: 0 0 3rem 2.2rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .5s ease, transform .5s ease;
+
+    @include flex(column, flex-start, flex-start, 0);
+
+    &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 6px;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background-color: $primary;
+        border: 3px solid $background;
+        box-shadow: 0 0 0 2px rgba($primary, .35);
+        z-index: 1;
+    }
+
+    &.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    &:last-child {
+        padding-bottom: 0;
+    }
+}
+
+.period {
+    color: $primary;
+    font-size: .8rem;
+    font-weight: 500;
+    margin-bottom: .4rem;
+    letter-spacing: .03em;
+}
+
+.subtitle {
+    margin-top: .15rem;
+    margin-bottom: .4rem;
+    color: $muted-foreground;
+    font-size: .9rem;
+}
+
+.description {
+    margin-top: .25rem;
+    color: $muted-foreground;
+    font-size: .9rem;
+    line-height: 1.6;
+}
