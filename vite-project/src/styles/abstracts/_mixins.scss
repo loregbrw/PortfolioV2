@@ -49,7 +49,7 @@ $breakpoints: (
         width: 2.5rem;
         height: 3px;
         background-color: $primary;
-        margin-top: 0.5rem;
+        margin-top: .5rem;
         border-radius: 2px;
     }
 }
@@ -57,7 +57,7 @@ $breakpoints: (
 @mixin fade-in-up {
     opacity: 0;
     transform: translateY(30px);
-    transition: opacity 0.85s ease, transform 0.85s ease;
+    transition: opacity .85s ease, transform .85s ease;
 
     &.visible {
         opacity: 1;

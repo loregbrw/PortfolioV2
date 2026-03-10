@@ -7,9 +7,9 @@
     left: 0;
     right: 0;
     z-index: 100;
-    background-color: rgba($background, 0.85);
+    background-color: rgba($background, .85);
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba($foreground, 0.07);
+    border-bottom: 1px solid rgba($foreground, .07);
 }
 
 .nav {
@@ -44,7 +44,7 @@
 }
 
 .actions {
-    @include flex(row, flex-end, center, 0.75rem);
+    @include flex(row, flex-end, center, .75rem);
 }
 
 .langBtn {
@@ -110,7 +110,7 @@
         background-color: $background;
         padding: 1.5rem;
         gap: 1rem;
-        border-bottom: 1px solid rgba($foreground, 0.07);
+        border-bottom: 1px solid rgba($foreground, .07);
 
         &.linksOpen {
             display: flex;
