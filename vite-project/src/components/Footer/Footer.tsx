@@ -12,10 +12,10 @@ const Footer = () => {
             <div className={styles.inner}>
                 <p className={styles.copy}>© {year} {t('home.name')}</p>
                 <ul className={styles.links}>
-                    {SOCIAL_LINKS.slice(0, 2).map(({ label, url }) => (
+                    {SOCIAL_LINKS.slice(0, 2).map(({ id: label, url }) => (
                         <li key={label}>
                             <a href={url} target="_blank" rel="noopener noreferrer">
-                                {label}
+                                {t(`contact.${label}`)}
                             </a>
                         </li>
                     ))}
