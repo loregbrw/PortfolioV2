@@ -15,7 +15,7 @@ export const PROJECTS: Project[] = [
     {
         id: "portfolio",
         tags: ["React", "TypeScript", "Sass", "Vite"],
-        repo: "https://github.com/loregbrw",
+        repo: "https://github.com/loregbrw/PortfolioV2",
         image: portfolioImg,
     }
 ]

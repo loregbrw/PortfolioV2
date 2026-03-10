@@ -1,4 +1,7 @@
 {
+    "navbar": {
+        "toggle-language": "Switch to Portuguese"
+    },
     "home": {
         "greeting": "Hello, I'm",
         "name": "Lorena Gobara Falci",

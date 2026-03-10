@@ -12,12 +12,12 @@ const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
 
     const toggleLanguage = () => {
-        const next = i18n.language === 'pt' ? 'en' : 'pt';
+        const next = i18n.language === "pt" ? "en" : "pt";
         i18n.changeLanguage(next);
-        localStorage.setItem('language', next);
+        localStorage.setItem("language", next);
     };
 
-    const altText = i18n.language === 'pt' ? 'Switch to English' : 'Mudar para Português'
+    const altText = t("navbar.toggle-language");
 
     return (
         <header className={styles.header}>
@@ -36,11 +36,11 @@ const Navbar = () => {
 
                 <div className={styles.actions}>
                     <button className={styles.langBtn} onClick={toggleLanguage} aria-label="Toggle language" title={altText} >
-                        <img src={i18n.language === 'pt' ? enFlag : ptFlag} alt={altText} />
+                        <img src={i18n.language === "pt" ? enFlag : ptFlag} alt={altText} />
                     </button>
 
                     <button
-                        className={`${styles.menuBtn} ${menuOpen ? styles.menuOpen : ''}`}
+                        className={`${styles.menuBtn} ${menuOpen ? styles.menuOpen : ""}`}
                         onClick={() => setMenuOpen(prev => !prev)}
                         aria-label="Toggle menu"
                         aria-expanded={menuOpen}
