@@ -3,53 +3,78 @@
         "greeting": "Olá, eu sou",
         "name": "Lorena Gobara Falci",
         "role": "Desenvolvedora Full Stack",
-        "tagline": "Gosto de desenvolver aplicações web e APIs REST, resolver problemas com código limpo e explorar novas ferramentas e tecnologias.",
-        "cta_contact": "Entre em contato",
-        "cta_projects": "Ver projetos"
+        "tagline": "Desenvolvo aplicações web e APIs REST com foco em arquitetura de software, integração de sistemas e qualidade de código. Tenho experiência com sistemas industriais e soluções que conectam software a processos de manufatura.",
+        "contact": "Entrar em contato",
+        "projects": "Ver projetos"
     },
     "about": {
         "title": "Sobre",
-        "bio": "Sou desenvolvedora Full-Stack com foco em .NET e sistemas de manufatura, atuando na criação de soluções que conectam software e processos industriais. Trabalho com APIs, integrações e aplicações web, sempre priorizando organização, clareza arquitetural e código limpo. Busco evoluir constantemente como desenvolvedora e contribuir com soluções que tenham impacto real no negócio."
+        "bio": "Sou desenvolvedora Full Stack com foco em .NET e sistemas de manufatura. Trabalho no desenvolvimento de APIs, aplicações web e integrações entre sistemas industriais e plataformas corporativas. Tenho interesse especial em arquitetura de software, sistemas distribuídos e Internet das Coisas (IoT), buscando construir soluções bem estruturadas, escaláveis e confiáveis para ambientes de produção."
     },
     "experience": {
         "title": "Experiência",
         "items": {
-            "exp-1": {
-                "role": "Junior Digital Solutions Technician",
+            "bosch-junior": {
+                "role": "Técnica em Soluções Digitais Júnior",
                 "company": "Bosch Brasil",
                 "period": "Ago 2025 – Presente",
-                "description": "Desenvolvimento e manutenção de soluções de Sistema de Execução de Manufatura (MES) para linhas de produção automatizadas e manuais."
+                "description": "Desenvolvimento e manutenção de soluções de Manufacturing Execution System (MES) para linhas de produção automatizadas e manuais. Atuação em APIs backend com .NET, integração com máquinas industriais e suporte a sistemas utilizados diretamente no ambiente de produção, além de colaboração em implementação de funcionalidades e correções de bugs no frontend."
             },
-            "exp-2": {
-                "role": "Digital Solutions Trainee",
+            "bosch-trainee": {
+                "role": "Trainee em Soluções Digitais",
                 "company": "Bosch Brasil",
                 "period": "Dez 2024 – Jul 2025",
-                "description": "Codesenvolvimento de um sistema de gestão de competências e desempenho com dashboards interativos, contribuindo desde o conceito até a implantação."
+                "description": "Codesenvolvimento de um sistema Full Stack para gestão de competências e desempenho, incluindo dashboards interativos e análise de indicadores. Participação desde levantamento de requisitos até desenvolvimento e implantação da solução."
             },
-            "exp-3": {
-                "role": "Digital Solutions Apprentice",
+            "bosch-apprentice": {
+                "role": "Aprendiz em Soluções Digitais",
                 "company": "Bosch Brasil",
                 "period": "Ago 2023 – Nov 2024",
-                "description": "Conclusão de dupla certificação técnica em Desenvolvimento de Sistemas (SENAI e Bosch) com participação em projetos práticos de software."
+                "description": "Participação em programa técnico com formação dupla em Desenvolvimento de Sistemas (Senai e Bosch). Atuação em projetos práticos envolvendo desenvolvimento web, banco de dados e fundamentos de engenharia de software."
             }
         }
     },
     "skills": {
-        "title": "Habilidades"
+        "title": "Habilidades",
+        "interests-title": "Principais áreas de interesse",
+        "groups": {
+            "backend": "Backend",
+            "frontend": "Frontend",
+            "data": "Banco de Dados & ORM",
+            "architecture": "Arquitetura & Boas Práticas",
+            "languages": "Linguagens de Programação"
+        }
+    },
+    "education": {
+        "title": "Educação",
+        "items": {
+            "software-engineering": {
+                "degree": "Bacharelado em Engenharia de Software",
+                "institution": "UniSenaiPR",
+                "period": "2024 – 2027"
+            },
+            "systems-development": {
+                "degree": "Técnico em Desenvolvimento de Sistemas",
+                "institution": "SENAI PR + Bosch Brasil",
+                "period": "2023 – 2024"
+            }
+        }
     },
     "projects": {
         "title": "Projetos",
-        "view_code": "Ver repositório",
-        "view_live": "Acessar",
+        "repository": "Ver repositório",
         "items": {
             "portfolio": {
-                "title": "Portfólio V2",
-                "description": "Meu portfólio pessoal feito com React, TypeScript e Sass."
+                "title": "Portfólio",
+                "description": "Portfólio pessoal desenvolvido com React, TypeScript e Sass para apresentar minha experiência, projetos e habilidades como desenvolvedora."
             }
         }
     },
     "contact": {
         "title": "Contato",
-        "subtitle": "Sempre aberta a novos desafios, projetos e colaborações. Vamos conversar."
+        "subtitle": "Aberta a oportunidades, colaborações e novos desafios. Vamos conversar.",
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "email": "E-mail"
     }
 }

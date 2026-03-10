@@ -1,63 +1,80 @@
 {
+    "home": {
+        "greeting": "Hello, I'm",
+        "name": "Lorena Gobara Falci",
+        "role": "Full Stack Developer",
+        "tagline": "I develop web applications and REST APIs with a focus on software architecture, system integration, and code quality. I have experience with industrial systems and solutions that connect software to manufacturing processes.",
+        "contact": "Contact me",
+        "projects": "View projects"
+    },
     "about": {
         "title": "About",
-        "bio": "I'm a Full-Stack Developer focused on .NET and manufacturing systems (MES), creating solutions that connect backend, frontend, and industrial processes. I work with APIs, dashboards, and system integrations, always aiming to turn complex challenges into efficient and functional solutions."
+        "bio": "I am a Full Stack developer focused on .NET and manufacturing systems. I work on developing APIs, web applications, and integrations between industrial systems and corporate platforms. I have a strong interest in software architecture, distributed systems, and the Internet of Things (IoT), aiming to build well-structured, scalable, and reliable solutions for production environments."
     },
     "experience": {
         "title": "Experience",
         "items": {
-            "exp-1": {
+            "bosch-junior": {
                 "role": "Junior Digital Solutions Technician",
-                "company": "Bosch Brasil",
+                "company": "Bosch Brazil",
                 "period": "Aug 2025 – Present",
-                "description": "Developing and maintaining Manufacturing Execution System (MES) solutions for automated and manual production lines."
+                "description": "Development and maintenance of Manufacturing Execution System (MES) solutions for automated and manual production lines. Work includes backend APIs with .NET, integration with industrial machines, and support for systems used directly in the production environment, as well as collaboration on frontend feature implementation and bug fixes."
             },
-            "exp-2": {
+            "bosch-trainee": {
                 "role": "Digital Solutions Trainee",
-                "company": "Bosch Brasil",
+                "company": "Bosch Brazil",
                 "period": "Dec 2024 – Jul 2025",
-                "description": "Co-developer of a competency and performance management system with interactive dashboards, contributing from concept to deployment."
+                "description": "Co-developed a full stack system for competency and performance management, including interactive dashboards and indicator analysis. Participated in the process from requirements gathering to development and deployment of the solution."
             },
-            "exp-3": {
+            "bosch-apprentice": {
                 "role": "Digital Solutions Apprentice",
-                "company": "Bosch Brasil",
+                "company": "Bosch Brazil",
                 "period": "Aug 2023 – Nov 2024",
-                "description": "Completed dual technical certifications in Systems Development (SENAI and Bosch) while participating in practical software projects."
+                "description": "Participated in a technical apprenticeship program with dual education in Systems Development (SENAI and Bosch). Worked on practical projects involving web development, databases, and software engineering fundamentals."
             }
         }
     },
     "skills": {
-        "title": "Skills"
+        "title": "Skills",
+        "interests-title": "Main areas of interest",
+        "groups": {
+            "backend": "Backend",
+            "frontend": "Frontend",
+            "data": "Databases & ORM",
+            "architecture": "Architecture & Best Practices",
+            "languages": "Programming Languages"
+        }
+    },
+    "education": {
+        "title": "Education",
+        "items": {
+            "software-engineering": {
+                "degree": "Bachelor's Degree in Software Engineering",
+                "institution": "UniSenaiPR",
+                "period": "2024 – 2027"
+            },
+            "systems-development": {
+                "degree": "Technical Degree in Systems Development",
+                "institution": "SENAI PR + Bosch Brazil",
+                "period": "2023 – 2024"
+            }
+        }
     },
     "projects": {
         "title": "Projects",
-        "view_code": "View code",
-        "view_live": "View live",
+        "repository": "View repository",
         "items": {
             "portfolio": {
-                "title": "Portfolio V2",
-                "description": "My personal portfolio built with React, TypeScript, and Sass."
-            },
-            "bosch-dashboard": {
-                "title": "Performance Dashboard",
-                "description": "Competency and performance management system with interactive dashboards, built during my trainee period at Bosch."
-            },
-            "bosch-mes": {
-                "title": "MES Solution",
-                "description": "Manufacturing Execution System for automated and manual production lines at Bosch."
+                "title": "Portfolio",
+                "description": "Personal portfolio developed with React, TypeScript, and Sass to present my experience, projects, and skills as a developer."
             }
         }
     },
     "contact": {
         "title": "Contact",
-        "subtitle": "Let's talk! Reach out through the links below."
-    },
-    "home": {
-        "greeting": "Hi, I'm",
-        "name": "Lorena Gobara Falci",
-        "role": "Full Stack Developer",
-        "tagline": "I enjoy developing web applications and REST APIs, solving problems with clean code, and exploring new tools and technologies.",
-        "cta_contact": "Get in touch",
-        "cta_projects": "See projects"
+        "subtitle": "Open to opportunities, collaborations, and new challenges. Let's connect.",
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "email": "Email"
     }
 }
